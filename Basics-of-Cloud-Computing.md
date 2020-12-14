@@ -50,3 +50,33 @@ Examples: Gmail is a Email Cloud Service. Dropbox is a cloud storage service bui
     * Elasticity: ability to scale out and scale in when needed.
     * High-availability and fault-tolerance: build across data centers.
     * Agility: rapidly develop, test and launch software applications.
+
+
+**Types of Cloud Computing**
+
+   * Infrastructure as a Service (IaaS)
+       * Provides Networking, Computers, Data Storage Space. Similar to On-Premises IT.
+   * Platform as a Service (PaaS)
+       * Removes the need for an Organization to manage the underlying infrastructure. Focus on deployment and management of Applications.
+   * Software as a Service (SaaS)
+       * Completed product that is run and managed by the Service Provider.
+
+![](https://kinsta.com/wp-content/uploads/2020/04/responsibilities-of-cloud-service-models.png)
+
+**Types of Cloud Computing Examples**
+
+   * Infrastructure as a Service (IaaS)
+       * Amazon EC2 on AWS. 
+       * GCP, Azure, Digital Ocean
+   * Platform as a Service (PaaS)
+       * Elastic Beanstalk on AWS.
+       * Heroku, GCP, Azure.
+   * Software as a Service (SaaS)
+       * Many AWS Services.
+       * Gmail, Zoom, Dropbox
+
+**Pricing of Cloud**
+
+   * Compute
+   * Storage
+   * Data Transfer OUT of Cloud. IN is free.
