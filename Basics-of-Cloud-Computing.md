@@ -1,0 +1,44 @@
+**What is Cloud Computing**
+
+Cloud Computing is the _on demand delivery_ of compute power, DB storage, applications and other IT Resources.
+
+Through a cloud service platform, you're going to get a _pay-as-you-go_ pricing.
+
+You can provision exactly the kind of resources you need and you can access them almost instantly.
+
+**Amazon Web Services** owns and maintains the network-connected hardware required for these application services while you provision and use what you need via a web application.
+
+Examples: Gmail is a Email Cloud Service. Dropbox is a cloud storage service built on AWS. Netflix is a video on demand service and built entirely on AWS.
+
+**Deployment models of Cloud:**
+
+1. Private Cloud
+
+2. Public Cloud:
+
+   * AWS
+   * Azure
+   * Google Cloud
+
+3. Hybrid Cloud
+
+
+**Five Characteristics of Cloud Computing**
+  
+    * On-demand self service.
+    * Broad network access.
+    * Multi Tenancy and Resource Pooling (multiple customers can share same infrastructure and applications with security and privacy)
+    * Rapid Elasticity and Scalability.
+    * Measured Service. 
+
+**Six Advantages of Cloud Computing**
+
+    * Trade Capital Expense **(CAPEX)** for Operational Expense **(OPEX)**.
+           * Pay on-demand: Do not own the hardware. 
+           * Reduce Total Cost of Ownership **(TCO)** and Operational Expense **(OPEX)**.
+    * Benefit from massive economies of sale.
+    * Stop guessing capacity. Scale based on the actual measured usage.
+    * Increased Speed and Agility.
+    * Stop spending money running and maintaining data centers.
+    * Go Global in minutes by leveraging the AWS Global Infrastructure.
+   
