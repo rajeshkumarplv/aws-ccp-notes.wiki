@@ -38,7 +38,7 @@ MFA Devices for AWS:
 
 ### Hardware Key FOB MFA Device.
 
-## Hardware Key FOB MFA Device for AWS Gov Cloud (US) by SurePass.
+### Hardware Key FOB MFA Device for AWS Gov Cloud (US) by SurePass.
 
 
 ## How to access AWS?
@@ -49,5 +49,27 @@ MFA Devices for AWS:
 Access Keys are generated through AWS Console.
 Users can manage their own Access Keys. Access Keys are Secret, like Password. Do not Share.
 
-Do not use Root Account to create Security Credentials.
+**Do not use Root Account to create Security Credentials.**
 
+## IAM Roles for AWS Services
+
+In order for some AWS Services to perform actions on your behalf, we will assign permissions to AWS Services using IAM Roles.
+Common Roles are **EC2 Instance Roles, Lambda Function Roles, Roles for CloudFormation.**
+
+## IAM Security Tools
+
+1. IAM Credentials Report (At Account Level)
+2. IAM Access Advisor (At User level)
+
+## Guidelines and Best Practices.
+1. Dont use root account except for AWS Account Setup.
+2. Assign users to Groups and Permissions to Groups.
+3. Create strong password policy.
+4. Use and enforce use of MFA.
+5. Create and use Roles for giving permissions to AWS Services.
+6. Use Access Keys for Programmatic Access (CLI/SDK).
+7. Never share IAM Users and Access Keys.
+
+## Shared Responsibility Model of IAM
+Customers are responsible for defining and using IAM policies.
+AWS is responsible for Infrastructure Security, Compliance Validation and Configuration and Vulnerability Analysis.
