@@ -80,3 +80,9 @@ Examples: Gmail is a Email Cloud Service. Dropbox is a cloud storage service bui
    * Compute
    * Storage
    * Data Transfer OUT of Cloud. IN is free.
+
+**Regions and Availability Zones**
+
+The AWS Cloud infrastructure is built around **AWS Regions and Availability Zones**. An _AWS Region_ is a physical location in the world where we have multiple Availability Zones. _Availability Zones_ consist of _one or more discrete data centers_, each with redundant power, networking, and connectivity, housed in separate facilities. These Availability Zones offer you the ability to operate production applications and databases that are more highly available, fault tolerant, and scalable than would be possible from a single data center. The AWS Cloud operates in over **77 Availability Zones within over 24 geographic Regions around the world**, with announced plans for more Availability Zones and Regions.
+
+Each Amazon Region is designed to be completely isolated from the other Amazon Regions. This achieves the greatest possible fault tolerance and stability.` Each Availability Zone is isolated, but the Availability Zones in a Region are connected through low-latency links.` AWS provides you with the flexibility to place instances and store data within multiple geographic regions as well as across multiple Availability Zones within each AWS Region. `Each Availability Zone is designed as an independent failure zone.  `
