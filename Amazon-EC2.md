@@ -10,6 +10,18 @@ It mainly consists of the below Capabilities:
 
 Knowing EC2 is fundamental to understand how Cloud Works.
 
+## EC2 sizing & configuration options
+
+• Operating System (OS): Linux or Windows
+• How much compute power & cores (CPU)
+• How much random-access memory (RAM)
+• How much storage space:
+• Network-attached (EBS & EFS)
+• hardware (EC2 Instance Store)
+• Network card: speed of the card, Public IP address
+• Firewall rules: security group
+• Bootstrap script (configure at first launch): EC2 User Data
+
 ## Steps to Launch EC2 Instance
 
 **Step 1: Choose an Amazon Machine Image (AMI)**
@@ -42,3 +54,28 @@ A copy of a tag can be applied to volumes, instances or both.Tags will be applie
 
 **Step 6: Configure Security Group**
           A security group is a set of firewall rules that control the traffic for your instance. On this page, you can add rules to allow specific traffic to reach your instance. For example, if you want to set up a web server and allow Internet traffic to reach your instance, add rules that allow unrestricted access to the HTTP and HTTPS ports. You can create a new security group or select from an existing one below. 
+
+
+
+## Introduction to Security Groups
+• Security Groups are the fundamental of network security in AWS
+• They `control how traffic is allowed into or out of our EC2 Instances`.
+• Security groups only contain rules
+• Security groups rules can reference by IP or by security group
+
+## Security groups are acting as a “firewall” on EC2 instances
+They regulate:
+• Access to Ports
+• Authorised IP ranges – IPv4 and IPv6
+• Control of inbound network (from other to the instance)
+• Control of outbound network (from the instance to other)
+
+## Classic Ports to know
+• 22 = SSH (Secure Shell) - log into a Linux instance
+• 21 = FTP (File Transport Protocol) – upload files into a file share
+• 22 = SFTP (Secure File Transport Protocol) – upload files using SSH
+• 80 = HTTP – access unsecured websites
+• 443 = HTTPS – access secured websites
+• 3389 = RDP (Remote Desktop Protocol) – log into a Windows instance
+
+## Use EC2 Instance Connect it will work with Amazon Linux 2 AMI.
