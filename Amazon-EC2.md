@@ -148,3 +148,17 @@ Which purchasing option is right for me?
 • Reserved: like planning ahead and if we plan to stay for a long time, we may get a good discount.
 • Spot instances: the hotel allows people to bid for the empty rooms and the highest bidder keeps the rooms. You can get kicked out at any time
 • Dedicated Hosts: We book an entire building of the resort
+
+Shared Responsibility Model for EC2
+AWS: 
+• Infrastructure (global network security)
+• Isolation on physical hosts
+• Replacing faulty hardware
+• Compliance validation
+
+End Users:
+• Security Groups rules
+• Operating-system patches and updates
+• Software and utilities installed on the EC2 instance
+• IAM Roles assigned to EC2 & IAM user access management
+• Data security on your instance
