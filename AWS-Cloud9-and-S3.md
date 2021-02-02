@@ -1,0 +1,63 @@
+## A cloud IDE for writing, running, and debugging code
+
+### AWS Cloud9 is a cloud-based integrated development environment (IDE) that lets you write, run, and debug your code with just a browser. It includes a code editor, debugger, and terminal. 
+
+* Cloud9 comes prepackaged with essential tools for popular programming languages, including JavaScript, Python, PHP, and more, so you don’t need to install files or configure your development machine to start new projects.
+
+* Since your Cloud9 IDE is cloud-based, you can work on your projects from your office, home, or anywhere using an internet-connected machine.
+
+* Cloud9 also provides a seamless experience for developing serverless applications enabling you to easily define resources, debug, and switch between local and remote execution of serverless applications. With Cloud9, you can quickly share your development environment with your team, enabling you to pair program and track each other's inputs in real time.
+
+* An AWS Cloud9 environment is a place where you store your project's files and where you run the tools to develop your applications.
+
+Using the AWS Cloud9 IDE, you can:
+
+1. Store your project's files locally on the instance or server.
+
+2. Clone a remote code repository— such as a repo in **AWS CodeCommit** —into your environment.
+
+3. Work with a combination of local and cloned files in the environment.
+
+You can create and switch between multiple environments, with each environment set up for a specific development project. By storing the environment in the cloud, your projects no longer need to be tied to a single computer or server setup. This enables you to do things such as easily switch between computers and more quickly onboard developers to your team.
+
+![high-level overview of how AWS Cloud9 works](https://docs.aws.amazon.com/cloud9/latest/user-guide/images/arch.png)
+
+### Create an S3 Bucket
+
+ec2-user:~/environment/aws-modern-application-workshop (java) $ aws s3 mb s3://rajpillufirstawss3bucket
+make_bucket: rajpillufirstawss3bucket
+
+You can verify that the bucket was created successfully using the aws s3 ls command.
+
+ec2-user:~/environment/aws-modern-application-workshop (java) $ aws s3 ls s3://rajpillufirstawss3bucket
+
+###Update the S3 Bucket Policy
+
+To serve as a public website, we can create an S3 Bucket Policy that indicates objects stored within this new bucket are publicly accessible. S3 Bucket Policies are represented as JSON documents that authorizes or denies the invocation of S3 Actions (S3 API calls) to Principals (in our public example case, anyone).
+
+### bucket-policy.json
+
+{
+  "Id": "MyPolicy",
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadForGetBucketObjects",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::rajpillufirstawss3bucket/*"
+    }
+  ]
+}
+
+### How to delete a bucket policy?
+
+aws s3api delete -bucket-policy --bucket rajpillufirstawss3bucket
+
+### CLI command to add a public bucket policy to your website:
+
+aws s3api put-bucket-policy --bucket rajpillufirstawss3bucket --policy file://~/environment/aws-modern-application-workshop/module-1/aws-cli/website-bucket-policy.json
+ 
+
+
