@@ -59,5 +59,20 @@ aws s3api delete -bucket-policy --bucket rajpillufirstawss3bucket
 
 aws s3api put-bucket-policy --bucket rajpillufirstawss3bucket --policy file://~/environment/aws-modern-application-workshop/module-1/aws-cli/website-bucket-policy.json
  
+### Access the S3 object
 
+curl -I "https://rajpillufirstawss3bucket.s3.amazonaws.com/index.html"
+HTTP/1.1 200 OK
+
+### Configure website Hosting
+
+aws s3 website s3://rajpillufirstawss3bucket --index-document index.html
+
+URL of the site: http://rajpillufirstawss3bucket.s3-website-us-east-1.amazonaws.com/
+
+### Hosting a static website using Amazon S3
+
+To host a static website on Amazon S3, you configure an Amazon S3 bucket for website hosting and then upload your website content to the bucket. When you configure a bucket as a static website, you must enable website hosting, set permissions, and create and add an index document. Depending on your website requirements, you can also configure redirects, web traffic logging, and a custom error document.
+
+After you configure your bucket as a static website, you can access the bucket through the AWS Region-specific Amazon S3 website endpoints for your bucket. Website endpoints are different from the endpoints where you send REST API requests. For more information, see Website endpoints. Amazon S3 doesn't support HTTPS access for website endpoints. If you want to use HTTPS, you can use CloudFront to serve a static website hosted on Amazon S3.
 
